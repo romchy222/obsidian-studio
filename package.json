@@ -16,7 +16,7 @@
   "build": {
     "appId": "com.kairos.os",
     "productName": "Kairos OS",
-    "compression": "normal",
+    "compression": "store",
     "directories": {
       "output": "release"
     },
